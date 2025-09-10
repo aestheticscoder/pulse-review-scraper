@@ -1,0 +1,36 @@
+{
+  "name": "pulse-review-scraper",
+  "version": "1.0.0",
+  "description": "A Node.js tool to scrape product reviews from G2, Capterra, and Trustpilot",
+  "main": "src/index.js",
+  "bin": {
+    "review-scraper": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test:g2": "node src/index.js -c \"Slack\" -s \"2024-01-01\" -e \"2024-09-11\" -p \"g2\" -o \"./output/slack_g2_reviews.json\"",
+    "test:capterra": "node src/index.js -c \"HubSpot\" -s \"2024-01-01\" -e \"2024-09-11\" -p \"capterra\" -o \"./output/hubspot_capterra_reviews.json\"",
+    "test:trustpilot": "node src/index.js -c \"Shopify\" -s \"2024-01-01\" -e \"2024-09-11\" -p \"trustpilot\" -o \"./output/shopify_trustpilot_reviews.json\""
+  },
+  "keywords": [
+    "web-scraping",
+    "reviews",
+    "g2",
+    "capterra",
+    "trustpilot",
+    "node.js",
+    "puppeteer"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "cheerio": "^1.0.0-rc.12",
+    "axios": "^1.5.0",
+    "fs-extra": "^11.1.1",
+    "commander": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
